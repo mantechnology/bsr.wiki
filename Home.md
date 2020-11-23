@@ -1,4 +1,3 @@
-# Notice.
 ## Manual
 [BSR User's Guide - Korean](https://mantech.jira.com/wiki/spaces/BSRUG/)
 ## QnA
