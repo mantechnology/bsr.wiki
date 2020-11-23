@@ -1,4 +1,9 @@
 # Notice.
+## Manual
+[BSR User's Guide - Korean](https://mantech.jira.com/wiki/spaces/BSRUG/)
+## QnA
+You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
+
 
 ### [2020-06-05]
 
