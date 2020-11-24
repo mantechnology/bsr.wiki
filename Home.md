@@ -1,5 +1,7 @@
 ## Manual
 [BSR User's Guide - Korean](https://mantech.jira.com/wiki/spaces/BSRUG/)
+[BSR User's Guide - English](https://mantech.jira.com/wiki/spaces/BUGE/)
+
 ## QnA
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
