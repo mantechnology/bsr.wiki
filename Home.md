@@ -1,5 +1,6 @@
 ## Manual
 [BSR User's Guide - Korean](https://mantech.jira.com/wiki/spaces/BSRUG/)
+
 [BSR User's Guide - English](https://mantech.jira.com/wiki/spaces/BUGE/)
 
 ## QnA
