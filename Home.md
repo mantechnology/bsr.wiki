@@ -7,6 +7,9 @@
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
 ## History
+### [2021-08-12]
+We have finally released the full version of bsr 1.6. Thanks to the many developers who contributed to the bsr project. (Special contributions from sachoi, swhan, nglee, and smgo.) It is expected that bsr will contribute a lot to the block replication open source industry.
+
 ### [2021-01-07]
 bsr 1.6-A7 is released. Now we are almost finished with the bsr alpha test. We look forward to releasing the stable 1.6 version soon.
 
