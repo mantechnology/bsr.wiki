@@ -7,7 +7,7 @@
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
 ## History
-### [2021-03-25]
+### [2022-03-25]
 1.6.1 provides the bsrmon utility for performance monitoring. It is based on debugfs and outputs the performance metrics of bsr to the command line and saves them to a file.
 
 ### [2021-08-12]
