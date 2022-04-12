@@ -7,6 +7,9 @@
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
 ## History
+### [2021-03-25]
+1.6.1 provides the bsrmon utility for performance monitoring. It is based on debugfs and outputs the performance metrics of bsr to the command line and saves them to a file.
+
 ### [2021-08-12]
 We have finally released the full version of bsr 1.6. Thanks to the many developers who contributed to the bsr project. (Special contributions from sachoi, swhan, nglee, and smgo.) It is expected that bsr will contribute a lot to the block replication open source industry.
 
