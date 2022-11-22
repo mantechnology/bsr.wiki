@@ -7,6 +7,9 @@
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
 ## History
+### [2022-08-18]
+1.6.2 two main features(system memory usage collection, highwater congestion detection) have been added, and from this version on, Rocky Linux is supported.
+
 ### [2022-03-25]
 1.6.1 provides the bsrmon utility for performance monitoring. It is based on debugfs and outputs the performance metrics of bsr to the command line and saves them to a file.
 
