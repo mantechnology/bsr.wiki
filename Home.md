@@ -7,6 +7,11 @@
 You can ask any questions about bsr at this [Issues](https://github.com/mantechnology/bsr/issues)
 
 ## History
+### [2023-07-08]
+We are releasing 1.6.3.0 full version and the 1.6.4.0 patch.
+1.6.3.0 adds support for mixed Windows/Linux configurations, support for Rocky 8.7,9 and Ubuntu 22.04, and many other stabilizations and improvements.
+1.6.4.0 patches an issue where a delayed ping response at the start of a synchronization could result in a disconnection.
+
 ### [2022-08-18]
 1.6.2 two main features(system memory usage collection, highwater congestion detection) have been added, and from this version on, Rocky Linux is supported.
 
