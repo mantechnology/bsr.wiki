@@ -9,9 +9,9 @@ In the I/O request flow and I/O response flow, if even one I/O is not processed 
 
 Fortunately, we reproduced the problem and collected a memory dump to analyze the cause. As a result, FeKern's post-processing routine of the I/O response flow confirmed the I/O stack where I/Os were left waiting.
 
-Analysis of I/O hang occurrence in a situation where security software and volume filter are operated together is to check if there is a module that prevents I/O processing from proceeding in the above I/O flows.
+Analysis of I/O hang occurrence in a situation where security software and volume filter are operated together is to check if there is a module that prevents I/O processing from proceeding in the above I/O flows. One thing to note is to pinpoint the specific point in the dump of the various I/O stacks that is causing the problem. Take courier delivery as an example,
 
-It is too hasty and complacent approach to limit the responsibility for undeliverable packages to the regional distribution center just because the parcel from the regional distribution center is said to be pending. Specifically, you need to determine at what point the I/O is waiting. You need to look specifically at which courier accidentally dropped your item. Even so, if you call the local distribution center and scream that it's your responsibility, you're the only fool.
+It is too hasty and complacent approach to limit responsibility for undeliverable items to the regional distribution center just because the parcel is pending at the regional distribution center. You need to determine at what point the I/O is waiting. You need to look specifically at which courier employee accidentally dropped the package. Despite that, if you insist on calling your local distribution center and telling them to take responsibility, you're bragging that you're an idiot.
 
 In other words, the evidence for a system hang must be specific.
 
